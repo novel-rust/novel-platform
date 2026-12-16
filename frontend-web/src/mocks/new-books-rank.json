@@ -1,0 +1,12 @@
+[
+  { "id": "401", "title": "新書榜冠軍", "author": "冠軍作者", "metric": "1,234,567", "cover": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=100&h=140&fit=crop" },
+  { "id": "402", "title": "新書榜亞軍", "author": "亞軍作者", "metric": "987,654", "cover": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=100&h=140&fit=crop" },
+  { "id": "403", "title": "新書榜季軍", "author": "季軍作者", "metric": "876,543", "cover": "https://images.unsplash.com/photo-1494783367193-149034c05e8f?w=100&h=140&fit=crop" },
+  { "id": "404", "title": "新書榜第四", "author": "第四作者", "metric": "765,432", "cover": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=100&h=140&fit=crop" },
+  { "id": "405", "title": "新書榜第五", "author": "第五作者", "metric": "654,321", "cover": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=140&fit=crop" },
+  { "id": "406", "title": "新書榜第六", "author": "第六作者", "metric": "543,210", "cover": "https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?w=100&h=140&fit=crop" },
+  { "id": "407", "title": "新書榜第七", "author": "第七作者", "metric": "432,109", "cover": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=100&h=140&fit=crop" },
+  { "id": "408", "title": "新書榜第八", "author": "第八作者", "metric": "321,098", "cover": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=100&h=140&fit=crop" },
+  { "id": "409", "title": "新書榜第九", "author": "第九作者", "metric": "210,987", "cover": "https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=100&h=140&fit=crop" },
+  { "id": "410", "title": "新書榜第十", "author": "第十作者", "metric": "109,876", "cover": "https://images.unsplash.com/photo-1494783367193-149034c05e8f?w=100&h=140&fit=crop" }
+]

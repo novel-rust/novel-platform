@@ -1,0 +1,47 @@
+# 替代建置：適用於無法連線 mcr.microsoft.com 的環境。
+# 使用 Docker Hub 的 Node 映像，建置時安裝 Chromium 與系統依賴。
+#
+# 建置：
+#   docker build -f Dockerfile.node -t novel-sidecar-crawler:latest .
+#
+# 若可連線 mcr.microsoft.com，優先使用 Dockerfile（Playwright 官方映像，建置較快）。
+
+FROM node:22-bookworm-slim
+
+ENV NODE_ENV=production \
+    DEBIAN_FRONTEND=noninteractive \
+    SIDECAR_HOST=0.0.0.0 \
+    SIDECAR_PORT=3001 \
+    SIDECAR_MAX_CONCURRENCY=4 \
+    SIDECAR_MAX_QUEUE=8 \
+    SIDECAR_MEMORY_LIMIT_MB=512 \
+    PLAYWRIGHT_BROWSERS_PATH=/ms-playwright
+
+WORKDIR /app
+
+# 1. 先安裝 npm 依賴（跳過 npm postinstall 的瀏覽器下載）
+# 2. 用 Playwright CLI 安裝 Chromium 與作業系統依賴
+COPY package.json package-lock.json ./
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends ca-certificates fonts-liberation xvfb \
+    && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm ci --omit=dev --no-fund --no-audit \
+    && npx playwright install --with-deps chromium \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY src ./src
+COPY server.js ./
+COPY start.sh ./
+RUN chmod +x start.sh
+
+# 非 root 使用者；Chromium 目錄需可讀取
+RUN useradd --create-home --uid 10001 sidecar \
+    && mkdir -p /ms-playwright \
+    && chown -R sidecar:sidecar /app /ms-playwright
+USER sidecar
+
+EXPOSE 3001
+
+HEALTHCHECK --interval=30s --timeout=5s --start-period=20s --retries=3 \
+  CMD node -e "fetch('http://127.0.0.1:3001/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+
+CMD ["./start.sh"]

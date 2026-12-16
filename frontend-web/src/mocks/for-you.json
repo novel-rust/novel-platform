@@ -1,0 +1,116 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "星際直播間",
+      "cover": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=300&h=400&fit=crop",
+      "author": "星海漫遊",
+      "description": "意外綁定跨星系直播系統，帶領地球觀眾探索未知星球與奇異文明，開啟一段熱血又有趣的星際冒險旅程。",
+      "category": "科幻未來"
+    },
+    {
+      "id": "2",
+      "title": "時光別墅",
+      "cover": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=300&h=400&fit=crop",
+      "author": "花園主人",
+      "description": "意外繼承了一棟古老的別墅，裡面藏著不為人知的秘密，在探索的過程中，發現了一個通往異世界的通道...",
+      "category": "穿越奇幻"
+    },
+    {
+      "id": "3",
+      "title": "青蔥歲月",
+      "cover": "https://images.unsplash.com/photo-1494783367193-149034c05e8f?w=300&h=400&fit=crop",
+      "author": "歲月如歌",
+      "description": "大學時代的夢想與友情總是美好而純真，畢業後的現實考驗更讓人加速成長。",
+      "category": "校園青春"
+    },
+    {
+      "id": "4",
+      "title": "深夜食堂",
+      "cover": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=300&h=400&fit=crop",
+      "author": "午夜廚師",
+      "description": "一家只在深夜營業的餐廳，每道菜都有一段故事，每位顧客都有自己的秘密。",
+      "category": "生活情感"
+    },
+    {
+      "id": "5",
+      "title": "商海浮沉",
+      "cover": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=300&h=400&fit=crop",
+      "author": "都市觀察者",
+      "description": "在這個繁華的都市中，創業與商戰風起雲湧。面對資本博弈與人性考驗，主角一步步建立自己的商業版圖。",
+      "category": "都市商戰"
+    },
+    {
+      "id": "6",
+      "title": "花園謎案",
+      "cover": "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=300&h=400&fit=crop",
+      "author": "推理大師",
+      "description": "平靜的別墅區接連發生離奇死亡事件，神秘的園丁似乎知道些什麼...",
+      "category": "懸疑推理"
+    },
+    {
+      "id": "7",
+      "title": "辦公室風雲",
+      "cover": "https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=300&h=400&fit=crop",
+      "author": "職場達人",
+      "description": "職場如戰場，在這沒有硝煙的戰場上，友情、愛情、背叛交織在一起。",
+      "category": "職場風雲"
+    },
+    {
+      "id": "8",
+      "title": "溫泉物語",
+      "cover": "https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?w=300&h=400&fit=crop",
+      "author": "溫泉主人",
+      "description": "遠離城市喧囂的溫泉旅館，卻隱藏著不為人知的秘密。",
+      "category": "溫泉度假"
+    },
+    {
+      "id": "9",
+      "title": "海灘戀歌",
+      "cover": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=300&h=400&fit=crop",
+      "author": "夏日戀歌",
+      "description": "夏日海灘的浪漫邂逅，卻沒想到會陷入一場精心設計的陰謀。",
+      "category": "浪漫愛情"
+    },
+    {
+      "id": "10",
+      "title": "別墅祕密",
+      "cover": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=300&h=400&fit=crop",
+      "author": "神秘作家",
+      "description": "繼承祖父的別墅，卻發現了藏在牆壁裡的日記，揭開了一段塵封已久的家族秘密。",
+      "category": "懸疑解密"
+    },
+    {
+      "id": "11",
+      "title": "逆風奔跑",
+      "cover": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=300&h=400&fit=crop",
+      "author": "熱血跑者",
+      "description": "從業餘體能訓練館出發，一路挑戰全國馬拉松與鐵人三項賽事，見證汗水與堅持的力量。",
+      "category": "體育競技"
+    },
+    {
+      "id": "12",
+      "title": "咖啡物語",
+      "cover": "https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=300&h=400&fit=crop",
+      "author": "咖啡師",
+      "description": "一家精品咖啡館，每位顧客都有著自己的故事。",
+      "category": "生活情感"
+    },
+    {
+      "id": "13",
+      "title": "圖書館幽靈",
+      "cover": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=300&h=400&fit=crop",
+      "author": "圖書管理員",
+      "description": "古老圖書館的深夜，總有一位神秘的訪客...",
+      "category": "懸疑推理"
+    },
+    {
+      "id": "14",
+      "title": "時尚週記",
+      "cover": "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=300&h=400&fit=crop",
+      "author": "時尚編輯",
+      "description": "光鮮亮麗的時尚圈背後，充滿了競爭與算計。",
+      "category": "職場風雲"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "featuredBook": {
+    "id": "101",
+    "title": "都市神醫傳奇",
+    "cover": "https://images.unsplash.com/photo-1559757175-5700dde675bc?w=400&h=500&fit=crop",
+    "author": "都市神醫",
+    "description": "青年醫者下山歷練，憑藉精湛的中醫絕學與過人膽識，懸壺濟世、破解疑難雜症，在繁華都市書寫一代醫道傳奇。"
+  },
+  "recommendedBooks": [
+    {
+      "id": "102",
+      "title": "全能保鏢",
+      "cover": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=200&h=280&fit=crop",
+      "author": "保鏢傳奇",
+      "description": "一代兵王回歸都市，成為美女總裁的貼身保鏢。",
+      "category": "都市風雲"
+    },
+    {
+      "id": "103",
+      "title": "商界女強人",
+      "cover": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&h=280&fit=crop",
+      "author": "商界傳奇",
+      "description": "年輕有為的企業家，如何在商場上運籌帷幄、逆轉乾坤。",
+      "category": "都市商戰"
+    },
+    {
+      "id": "104",
+      "title": "透視高手",
+      "cover": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=200&h=280&fit=crop",
+      "author": "透視之眼",
+      "description": "意外獲得透視能力，看透世間一切真相。",
+      "category": "都市爽文"
+    },
+    {
+      "id": "105",
+      "title": "星辰劍主",
+      "cover": "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=200&h=280&fit=crop",
+      "author": "青衫劍客",
+      "description": "少年得星辰劍意傳承，自微末崛起，踏上問鼎武道巔峰之路。",
+      "category": "玄幻奇幻"
+    },
+    {
+      "id": "106",
+      "title": "神級富豪",
+      "cover": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=200&h=280&fit=crop",
+      "author": "有錢任性",
+      "description": "繼承巨額遺產，開始不一樣的富豪人生。",
+      "category": "都市爽文"
+    },
+    {
+      "id": "107",
+      "title": "特種兵王",
+      "cover": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=200&h=280&fit=crop",
+      "author": "兵王歸來",
+      "description": "特種部隊退役，化身都市護花使者。",
+      "category": "都市風雲"
+    }
+  ],
+  "rankedBooks": [
+    { "id": "108", "title": "萬界仙尊", "author": "太初道人", "metric": "2,345,678", "cover": "https://images.unsplash.com/photo-1529335764857-3f1164d1cb24?w=100&h=140&fit=crop" },
+    { "id": "109", "title": "鐵血兵王", "author": "兵王", "metric": "1,987,654", "cover": "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=100&h=140&fit=crop" },
+    { "id": "110", "title": "絕品醫仙", "author": "醫仙", "metric": "1,654,321", "cover": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=100&h=140&fit=crop" },
+    { "id": "111", "title": "都市護衛", "author": "鐵衛", "metric": "1,234,567", "cover": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100&h=140&fit=crop" },
+    { "id": "112", "title": "特權都市", "author": "都市", "metric": "987,654", "cover": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=140&fit=crop" },
+    { "id": "113", "title": "狂少都市", "author": "狂少", "metric": "876,543", "cover": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=140&fit=crop" },
+    { "id": "114", "title": "超級保安", "author": "保安", "metric": "765,432", "cover": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=140&fit=crop" },
+    { "id": "115", "title": "貼身高手", "author": "高手", "metric": "654,321", "cover": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&h=140&fit=crop" },
+    { "id": "116", "title": "全能高手", "author": "全能", "metric": "543,210", "cover": "https://images.unsplash.com/photo-1504257432389-52343af06ae3?w=100&h=140&fit=crop" },
+    { "id": "117", "title": "都市奇醫", "author": "奇醫", "metric": "432,109", "cover": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=100&h=140&fit=crop" }
+  ]
+}

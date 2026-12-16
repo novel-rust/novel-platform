@@ -1,0 +1,29 @@
+target/
+node_modules/
+.codegraph
+.magpie
+dist/
+dist-bundle/
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# development
+docs/
+TASKS_*.md
+init_rust_ai_workspace.sh
+.openidea/
+
+# data 數據文件（運行時自動生成，不應追蹤）
+data/
+data/novel.db
+data/redb_db/*
+!data/redb_db/.gitkeep
+data/novel_storage/book.dat
+data/zstd_dict.bin
+
+# 例外：後台側邊欄設定屬原始碼，需納入版控（`data/` 規則會在任何層級比對到）
+!frontend-admin/src/components/layout/data/
+!frontend-admin/src/components/layout/data/**
+.aider*

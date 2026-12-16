@@ -1,0 +1,9 @@
+node_modules
+logs
+test
+scripts
+.git
+.gitignore
+.DS_Store
+*.log
+*.md

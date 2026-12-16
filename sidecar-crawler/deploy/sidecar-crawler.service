@@ -1,0 +1,40 @@
+[Unit]
+Description=Novel Platform Playwright Sidecar (Phase 3 Slow Path)
+Documentation=file:///opt/novel-platform/sidecar-crawler/README.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=novel
+Group=novel
+WorkingDirectory=/opt/novel-platform/sidecar-crawler
+
+Environment=NODE_ENV=production
+Environment=SIDECAR_HOST=127.0.0.1
+Environment=SIDECAR_PORT=3001
+Environment=SIDECAR_MAX_CONCURRENCY=4
+Environment=SIDECAR_MAX_QUEUE=8
+Environment=SIDECAR_MEMORY_LIMIT_MB=512
+# 若 Chromium 安裝在系統路徑（npx playwright install --with-deps chromium）
+Environment=PLAYWRIGHT_BROWSERS_PATH=/opt/ms-playwright
+
+ExecStart=/usr/bin/node server.js
+Restart=always
+RestartSec=3
+TimeoutStopSec=15
+
+# 記憶體上限：超過時由 systemd 終止並自動重啟
+MemoryMax=768M
+
+# 安全強化
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/novel-platform/sidecar-crawler
+# Playwright 需要寫入瀏覽器快取；若使用預設 ~/.cache 請調整 ProtectHome
+ReadWritePaths=/opt/ms-playwright
+
+[Install]
+WantedBy=multi-user.target

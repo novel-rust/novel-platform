@@ -1,0 +1,14 @@
+{
+  "messages": [
+    { "id": "1001", "type": "system", "typeLabel": "系統", "typeColor": "bg-blue-500", "title": "歡迎回來", "content": "感謝您加入我們的平台，希望您在這裡能夠找到喜歡的小說。", "timestamp": "2024-01-22T10:00:00Z", "isRead": false },
+    { "id": "1002", "type": "update", "typeLabel": "更新", "typeColor": "bg-green-500", "title": "小說更新通知", "content": "您收藏的《都市修仙傳》已更新至第123章，趕快來閱讀吧！", "timestamp": "2024-01-22T08:30:00Z", "isRead": false },
+    { "id": "1003", "type": "activity", "typeLabel": "活動", "typeColor": "bg-yellow-500", "title": "新年活動開啟", "content": "新年期間登入即可獲得積分獎勵，快來參與吧！", "timestamp": "2024-01-22T06:00:00Z", "isRead": true },
+    { "id": "1004", "type": "recommendation", "typeLabel": "推薦", "typeColor": "bg-purple-500", "title": "為您推薦", "content": "根據您的閱讀歷史，我們為您推薦了以下小說：《穿越時空》、《玄幻巔峰》。", "timestamp": "2024-01-21T18:00:00Z", "isRead": true },
+    { "id": "1005", "type": "feedback", "typeLabel": "反饋", "typeColor": "bg-red-500", "title": "意見回饋", "content": "您的意見我們已經收到，感謝您的寶貴建議！", "timestamp": "2024-01-20T12:00:00Z", "isRead": true }
+  ],
+  "pagination": {
+    "page": 1,
+    "totalPages": 2,
+    "total": 10
+  }
+}

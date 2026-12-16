@@ -1,0 +1,14 @@
+[
+  { "id": "501", "category": "都市生活", "title": "都市修仙傳", "chapter": "第123章", "wordCount": 125000, "author": "都市作家", "updateTime": "2024-01-22 10:30", "isFree": true, "gender": "male", "adultRatio": 0 },
+  { "id": "502", "category": "穿越時空", "title": "穿越後我成了大佬", "chapter": "第456章", "wordCount": 234000, "author": "穿越作者", "updateTime": "2024-01-22 09:45", "isFree": true, "gender": "male", "adultRatio": 0 },
+  { "id": "503", "category": "玄幻奇幻", "title": "玄幻世界", "chapter": "第789章", "wordCount": 345000, "author": "玄幻作者", "updateTime": "2024-01-22 09:00", "isFree": true, "gender": "male", "adultRatio": 0 },
+  { "id": "504", "category": "武俠仙俠", "title": "江湖風雲", "chapter": "第101章", "wordCount": 156000, "author": "武俠作者", "updateTime": "2024-01-21 22:30", "isFree": true, "gender": "male", "adultRatio": 0 },
+  { "id": "505", "category": "科幻空間", "title": "星際冒險", "chapter": "第202章", "wordCount": 278000, "author": "科幻作者", "updateTime": "2024-01-21 20:15", "isFree": true, "gender": "male", "adultRatio": 0 },
+  { "id": "506", "category": "歷史軍事", "title": "戰爭風雲", "chapter": "第303章", "wordCount": 189000, "author": "歷史作者", "updateTime": "2024-01-21 18:00", "isFree": true, "gender": "male", "adultRatio": 0 },
+  { "id": "507", "category": "言情小說", "title": "愛情故事", "chapter": "第404章", "wordCount": 167000, "author": "言情作者", "updateTime": "2024-01-21 16:30", "isFree": true, "gender": "female", "adultRatio": 0 },
+  { "id": "508", "category": "懸疑推理", "title": "神秘案件", "chapter": "第505章", "wordCount": 145000, "author": "懸疑作者", "updateTime": "2024-01-21 14:20", "isFree": true, "gender": "male", "adultRatio": 0 },
+  { "id": "509", "category": "遊戲競技", "title": "電競之路", "chapter": "第606章", "wordCount": 198000, "author": "遊戲作者", "updateTime": "2024-01-21 12:10", "isFree": true, "gender": "male", "adultRatio": 0 },
+  { "id": "510", "category": "都市商戰", "title": "豪門風雲", "chapter": "第707章", "wordCount": 234000, "author": "商戰作者", "updateTime": "2024-01-21 10:00", "isFree": false, "gender": "female", "adultRatio": 0 },
+  { "id": "511", "category": "穿越時空", "title": "回到過去", "chapter": "第808章", "wordCount": 267000, "author": "穿越作者2", "updateTime": "2024-01-20 22:45", "isFree": false, "gender": "female", "adultRatio": 0 },
+  { "id": "512", "category": "言情小說", "title": "甜蜜戀愛", "chapter": "第909章", "wordCount": 134000, "author": "甜文作者", "updateTime": "2024-01-20 20:30", "isFree": false, "gender": "female", "adultRatio": 0 }
+]

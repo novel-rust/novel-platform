@@ -1,0 +1,11 @@
+[
+  { "id": "301", "cover": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=300&h=400&fit=crop", "title": "新書推薦1", "description": "這是一本最新上架的小說，講述了...", "author": "新書作者1", "authorUrl": "#", "category": "都市", "categoryUrl": "#" },
+  { "id": "302", "cover": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=300&h=400&fit=crop", "title": "新書推薦2", "description": "這是一本最新上架的小說，講述了...", "author": "新書作者2", "authorUrl": "#", "category": "穿越", "categoryUrl": "#" },
+  { "id": "303", "cover": "https://images.unsplash.com/photo-1494783367193-149034c05e8f?w=300&h=400&fit=crop", "title": "新書推薦3", "description": "這是一本最新上架的小說，講述了...", "author": "新書作者3", "authorUrl": "#", "category": "玄幻", "categoryUrl": "#" },
+  { "id": "304", "cover": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=300&h=400&fit=crop", "title": "新書推薦4", "description": "這是一本最新上架的小說，講述了...", "author": "新書作者4", "authorUrl": "#", "category": "武俠", "categoryUrl": "#" },
+  { "id": "305", "cover": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=400&fit=crop", "title": "新書推薦5", "description": "這是一本最新上架的小說，講述了...", "author": "新書作者5", "authorUrl": "#", "category": "科幻", "categoryUrl": "#" },
+  { "id": "306", "cover": "https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?w=300&h=400&fit=crop", "title": "新書推薦6", "description": "這是一本最新上架的小說，講述了...", "author": "新書作者6", "authorUrl": "#", "category": "都市", "categoryUrl": "#" },
+  { "id": "307", "cover": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=300&h=400&fit=crop", "title": "新書推薦7", "description": "這是一本最新上架的小說，講述了...", "author": "新書作者7", "authorUrl": "#", "category": "歷史", "categoryUrl": "#" },
+  { "id": "308", "cover": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=300&h=400&fit=crop", "title": "新書推薦8", "description": "這是一本最新上架的小說，講述了...", "author": "新書作者8", "authorUrl": "#", "category": "言情", "categoryUrl": "#" },
+  { "id": "309", "cover": "https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=300&h=400&fit=crop", "title": "新書推薦9", "description": "這是一本最新上架的小說，講述了...", "author": "新書作者9", "authorUrl": "#", "category": "懸疑", "categoryUrl": "#" }
+]

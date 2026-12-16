@@ -1,0 +1,27 @@
+{
+  "name": "sidecar-crawler",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Playwright render sidecar for novel-platform crawler (Phase 3 Slow Path)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test",
+    "stress": "node scripts/stress.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "p-limit": "^7.1.1",
+    "playwright": "^1.55.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "devDependencies": {
+    "supertest": "^7.1.4"
+  }
+}

@@ -1,0 +1,82 @@
+[package]
+name = "novel-backend"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "novel_backend"
+path = "src/lib.rs"
+
+[[bin]]
+name = "novel-backend"
+path = "src/main.rs"
+
+[dependencies]
+actix-web = { version = "4", features = ["macros"] }
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+uuid = { version = "1", features = ["v4"] }
+log = "0.4"
+
+# SQLite 非同步客戶端（搭配 Tokio 執行緒，適合 Actix-web 後端）
+sqlx = { version = "0.7", features = ["sqlite", "runtime-tokio", "migrate"] }
+
+# Redb 高速 KV / 列表快取（純 Rust 嵌入式 Key-Value 引擎）
+redb = "2"
+
+# memmap2 記憶體映射檔案，零拷貝讀取
+memmap2 = "0.9"
+
+# zstd 壓縮，支援自定義詞典
+zstd = "0.13"
+
+# 內容去重 hash（xxh3-128，對壓縮後 block）
+xxhash-rust = { version = "0.8", features = ["xxh3"] }
+
+# 配置檔解析（data/config.toml，可熱重載）
+toml = "1"
+
+# Moka 高效能併發記憶體快取，支援 TTL 與 TinyLFU 淘汰策略
+moka = { version = "0.12", features = ["future"] }
+
+# 快速鎖（StatsBuffer 併發容器），已在依賴樹（0.12.5）
+parking_lot = "0.12"
+
+# Argon2 密碼雜湊驗證（安全儲存密碼）
+argon2 = "0.5"
+password-hash = "0.5"
+
+# JWT Token 發放（無狀態認證）
+jsonwebtoken = "8"
+chrono = "0.4"
+rand = "0.8"
+
+# .env 載入（NOVEL_HOST / NOVEL_PORT / JWT_SECRET 等）
+dotenvy = "0.15"
+
+# CORS 跨域請求中間件
+actix-cors = "0.6"
+mime_guess = "2"
+
+# rust-embed 靜態檔嵌入（單一執行檔部署）
+rust-embed = "8"
+actix-files = "0.6"
+
+# multipart 檔案上傳（封面圖片）
+actix-multipart = "0.7"
+futures-util = "0.3"
+
+# 爬蟲 Phase 1 Fast Path（僅 reqwort 直連，Sidecar 為 Phase 3 可選）
+reqwest = { version = "0.12", features = ["json", "gzip", "brotli", "cookies"] }
+scraper = "0.20"
+regex = "1.10"
+aho-corasick = "1"
+urlencoding = "2.1"
+
+# 純 Rust OpenCC 實作（取代 opencc-rust，零 C 依賴，單一二進制）
+ferrous-opencc = "0.4"
+
+[dev-dependencies]
+# 整合測試用 HTTP mock server
+wiremock = "0.6"

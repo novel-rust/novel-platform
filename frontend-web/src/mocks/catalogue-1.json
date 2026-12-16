@@ -1,0 +1,26 @@
+{
+  "volumes": [
+    {
+      "id": "volume-1",
+      "title": "第一卷：初入江湖",
+      "chapters": [
+        { "id": "90894942", "title": "第一章 意外的開始", "isVip": false, "wordCount": 1256 },
+        { "id": "90894943", "title": "第二章 師姐蘇瑤", "isVip": false, "wordCount": 1432 },
+        { "id": "90894944", "title": "第三章 修煉之路", "isVip": false, "wordCount": 1521 },
+        { "id": "90894945", "title": "第四章 初次較量", "isVip": false, "wordCount": 1687 },
+        { "id": "90894946", "title": "第五章 靈石到手", "isVip": true, "wordCount": 1890 }
+      ]
+    },
+    {
+      "id": "volume-2",
+      "title": "第二卷：風雲變色",
+      "chapters": [
+        { "id": "90894947", "title": "第六章 家族來人", "isVip": true, "wordCount": 2012 },
+        { "id": "90894948", "title": "第七章 暗流湧動", "isVip": true, "wordCount": 2156 },
+        { "id": "90894949", "title": "第八章 危機四伏", "isVip": true, "wordCount": 2234 },
+        { "id": "90894950", "title": "第九章 絕境求生", "isVip": true, "wordCount": 2410 },
+        { "id": "90894951", "title": "第十章 浴火重生", "isVip": true, "wordCount": 2567 }
+      ]
+    }
+  ]
+}

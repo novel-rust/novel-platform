@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="utf-8" />
+    <script>
+      // 首屏前套用閱讀設定（PREPAINT_SCRIPT）：
+      // 在瀏覽器第一次繪製前，把 localStorage 的 novelSettings 寫進 :root CSS 變數，
+      // 避免「先以預設字體/配色繪製、hydration 後再重繪」的閃動。
+      (function () {
+        try {
+          var raw = localStorage.getItem("novelSettings");
+          if (!raw) return;
+          var s = JSON.parse(raw);
+          if (!s || typeof s !== "object") return;
+
+          var fonts = [
+            "'PingFang TC', sans-serif",
+            "STKaiti, Kaiti, serif",
+            "SourceHanSerifTC-Regular, SourceHanSerifTW-Regular, STSong, Simsun, serif",
+            "' Microsoft JhengHei', sans-serif",
+            "'Lantinghei TC', sans-serif",
+          ];
+          var widths = ["640px", "800px", "1124px", "1280px"];
+          var root = document.documentElement;
+          var put = function (name, value) {
+            if (typeof value === "string" && value) root.style.setProperty(name, value);
+          };
+
+          if (fonts.indexOf(s.fontFamily) !== -1) put("--reader-font-family", s.fontFamily);
+          var size = Number(s.fontSize);
+          if (isFinite(size) && size >= 12 && size <= 72) put("--reader-font-size", size + "px");
+          if (widths.indexOf(s.pageWidth) !== -1) put("--reader-page-width", s.pageWidth);
+
+          var cs = s.colorScheme || {};
+          put("--reader-bg-body", cs.body);
+          put("--reader-bg-main", cs.main);
+          put("--reader-text", cs.text);
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="icon" href="%sveltekit.assets%/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    %sveltekit.head%
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents">%sveltekit.body%</div>
+  </body>
+</html>

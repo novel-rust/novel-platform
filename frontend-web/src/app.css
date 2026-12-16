@@ -1,0 +1,313 @@
+@import "tailwindcss";
+/* tw-animate-css 與 shadcn-svelte/tailwind.css 僅提供 `style` export 條件，
+   SvelteKit SSR(node) 建置無法解析，故 vendor 到本地以相對路徑匯入。 */
+@import "./lib/styles/tw-animate.css";
+@import "./lib/styles/shadcn-svelte.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ===== shadcn 主題覆寫：對映原版配色（以現碼為準，BASELINE.md §2） ===== */
+:root {
+	--background: #f6f8fa;
+	--foreground: #333333;
+	--card: #ffffff;
+	--card-foreground: #333333;
+	--popover: #ffffff;
+	--popover-foreground: #333333;
+	--primary: #e60000;
+	--primary-foreground: #ffffff;
+	--secondary: #f3f4f6;
+	--secondary-foreground: #333333;
+	--muted: #f5f7fa;
+	--muted-foreground: #6b7280;
+	--accent: #fef2f2;
+	--accent-foreground: #e60000;
+	--destructive: #ef4444;
+	--border: #e5e7eb;
+	--input: #d1d5db;
+	--ring: #e60000;
+	--chart-1: #e5e7eb;
+	--chart-2: #9ca3af;
+	--chart-3: #6b7280;
+	--chart-4: #4b5563;
+	--chart-5: #374151;
+	--sidebar: #f5f7fa;
+	--sidebar-foreground: #333333;
+	--sidebar-primary: #e60000;
+	--sidebar-primary-foreground: #ffffff;
+	--sidebar-accent: #fef2f2;
+	--sidebar-accent-foreground: #e60000;
+	--sidebar-border: #e5e7eb;
+	--sidebar-ring: #e60000;
+}
+
+.dark {
+	--background: oklch(0.145 0 0);
+	--foreground: oklch(0.985 0 0);
+	--card: oklch(0.205 0 0);
+	--card-foreground: oklch(0.985 0 0);
+	--popover: oklch(0.205 0 0);
+	--popover-foreground: oklch(0.985 0 0);
+	--primary: oklch(0.922 0 0);
+	--primary-foreground: oklch(0.205 0 0);
+	--secondary: oklch(0.269 0 0);
+	--secondary-foreground: oklch(0.985 0 0);
+	--muted: oklch(0.269 0 0);
+	--muted-foreground: oklch(0.708 0 0);
+	--accent: oklch(0.269 0 0);
+	--accent-foreground: oklch(0.985 0 0);
+	--destructive: oklch(0.704 0.191 22.216);
+	--border: oklch(1 0 0 / 10%);
+	--input: oklch(1 0 0 / 15%);
+	--ring: oklch(0.556 0 0);
+	--chart-1: oklch(0.87 0 0);
+	--chart-2: oklch(0.556 0 0);
+	--chart-3: oklch(0.439 0 0);
+	--chart-4: oklch(0.371 0 0);
+	--chart-5: oklch(0.269 0 0);
+	--sidebar: oklch(0.205 0 0);
+	--sidebar-foreground: oklch(0.985 0 0);
+	--sidebar-primary: oklch(0.488 0.243 264.376);
+	--sidebar-primary-foreground: oklch(0.985 0 0);
+	--sidebar-accent: oklch(0.269 0 0);
+	--sidebar-accent-foreground: oklch(0.985 0 0);
+	--sidebar-border: oklch(1 0 0 / 10%);
+	--sidebar-ring: oklch(0.556 0 0);
+}
+
+@theme inline {
+	--font-sans: 'PingFang TC', Helvetica, Arial, Verdana, Tahoma, sans-serif;
+	--color-sidebar-ring: var(--sidebar-ring);
+	--color-sidebar-border: var(--sidebar-border);
+	--color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+	--color-sidebar-accent: var(--sidebar-accent);
+	--color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+	--color-sidebar-primary: var(--sidebar-primary);
+	--color-sidebar-foreground: var(--sidebar-foreground);
+	--color-sidebar: var(--sidebar);
+	--color-chart-5: var(--chart-5);
+	--color-chart-4: var(--chart-4);
+	--color-chart-3: var(--chart-3);
+	--color-chart-2: var(--chart-2);
+	--color-chart-1: var(--chart-1);
+	--color-ring: var(--ring);
+	--color-input: var(--input);
+	--color-border: var(--border);
+	--color-destructive: var(--destructive);
+	--color-accent-foreground: var(--accent-foreground);
+	--color-accent: var(--accent);
+	--color-muted-foreground: var(--muted-foreground);
+	--color-muted: var(--muted);
+	--color-secondary-foreground: var(--secondary-foreground);
+	--color-secondary: var(--secondary);
+	--color-primary-foreground: var(--primary-foreground);
+	--color-primary: var(--primary);
+	--color-popover-foreground: var(--popover-foreground);
+	--color-popover: var(--popover);
+	--color-card-foreground: var(--card-foreground);
+	--color-card: var(--card);
+	--color-foreground: var(--foreground);
+	--color-background: var(--background);
+}
+
+/* 原版自訂色 token（novel-web tailwind.config） */
+@theme {
+	--color-text-main: #333333;
+	--color-primary-dark: #b30000;
+	--color-secondary-purple: #7354c0;
+	--color-tertiary-orange: #d58935;
+	--font-serif-tw: 'Source Han Serif TW', serif;
+}
+
+/* 閱讀設定 CSS 變數（ReaderSettings 預設值）。
+   首屏由 app.html 的 PREPAINT_SCRIPT 依 localStorage 覆寫，章節頁元件統一以 var(--reader-*) 取值。 */
+:root {
+	--reader-font-family: 'PingFang TC', sans-serif;
+	--reader-font-size: 20px;
+	--reader-bg-body: #f6f8fa;
+	--reader-bg-main: #ffffff;
+	--reader-text: #333333;
+	--reader-page-width: 1124px;
+}
+
+@layer base {
+	* {
+		@apply border-border;
+	}
+	body {
+		@apply bg-background text-foreground;
+		min-width: 1200px;
+	}
+	html {
+		@apply font-sans;
+		/* 保留捲軸 gutter，避免 modal 開啟時 scroll lock 移除捲軸導致 fixed 元素位移閃動 */
+		scrollbar-gutter: stable;
+	}
+	html, body {
+		overscroll-behavior: none;
+	}
+}
+
+/* ===== Web Fonts（本地靜態字體，隨前端一起打包） ===== */
+@font-face {
+	font-family: 'PingFang TC';
+	src: url('/fonts/PingFangTC-Light.woff2') format('woff2');
+	font-weight: 300;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: 'PingFang TC';
+	src: url('/fonts/PingFangTC-Regular.woff2') format('woff2');
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: 'PingFang TC';
+	src: url('/fonts/PingFangTC-Medium.woff2') format('woff2');
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: 'PingFang TC';
+	src: url('/fonts/PingFangTC-Semibold.woff2') format('woff2');
+	font-weight: 600;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: 'Source Han Serif TW';
+	src: url('/fonts/SourceHanSerifTW-Bold.woff2') format('woff2');
+	font-weight: bold;
+	font-style: normal;
+	font-display: swap;
+}
+
+/* ===== 自訂 HR 樣式 ===== */
+hr {
+	border: none;
+	border-top: 2px solid #a8a8a848;
+	margin: 20px 0;
+}
+
+/* ===== 統計數字字體（DIN Alternate，字檔在 static/fonts） ===== */
+@font-face {
+	font-family: 'DIN Alternate';
+	src: url('/fonts/DIN-Alternate.ttf') format('truetype');
+	font-weight: normal;
+	font-style: normal;
+	font-display: swap;
+}
+
+.font-din {
+	font-family: 'DIN Alternate', 'Helvetica Neue', Arial, sans-serif;
+	font-variant-numeric: tabular-nums;
+}
+
+/* ===== 圖示字體 novel-icons ===== */
+@font-face {
+	font-family: 'novel-icons';
+	src: url('/fonts/icons.woff2') format('woff2'),
+		url('/fonts/icons.woff') format('woff');
+	font-weight: normal;
+	font-style: normal;
+	font-display: swap;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+	font-family: 'novel-icons' !important;
+	speak: never;
+	font-style: normal;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	line-height: 1;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+.icon-bookshelf:before { content: "\e900"; }
+.icon-history:before { content: "\e901"; }
+.icon-message:before { content: "\e902"; }
+.icon-recommendations:before { content: "\e903"; }
+.icon-telegram:before { content: "\e904"; }
+.icon-x:before { content: "\e905"; }
+.icon-wheat_ears_right:before { content: "\e906"; }
+.icon-wheat_ears_left:before { content: "\e907"; }
+.icon-hot:before { content: "\e908"; }
+.icon-library:before { content: "\e909"; }
+.icon-catalogue:before { content: "\e890"; }
+.icon-settings:before { content: "\e639"; }
+.icon-detail:before { content: "\e623"; }
+.icon-bookmark:before { content: "\e612"; }
+.icon-qrcode:before { content: "\e613"; }
+.icon-report:before { content: "\e6a1"; }
+.icon-top:before { content: "\e62c"; }
+.icon-user:before { content: "\e600"; }
+.icon-search:before { content: "\e61f"; }
+.icon-zoom-in:before { content: "\e604"; }
+.icon-zoom-out:before { content: "\e603"; }
+.icon-desc:before { content: "\e601"; }
+.icon-asc:before { content: "\e602"; }
+
+/* ===== 複雜漸變（保留，不翻譯） ===== */
+.custom-half-gradient {
+	background: linear-gradient(to bottom, #e3e9ed, white) top / 100% 50% no-repeat,
+		white;
+}
+.custom-half-gradient-right {
+	background: linear-gradient(to bottom, #fdf8f5, white) top / 100% 50% no-repeat,
+		white;
+}
+
+/* 排行榜/列表頁漸變（原 items-container / gradient-*） */
+.items-container {
+	background: linear-gradient(to bottom, #fbf3e7, white) top / 100% 150px no-repeat, white;
+}
+.gradient-rose {
+	background: linear-gradient(to bottom, #fef3f4, white) top / 100% 150px no-repeat, white;
+}
+.gradient-purple {
+	background: linear-gradient(to bottom, #fcf3f9, white) top / 100% 150px no-repeat, white;
+}
+.gradient-orange {
+	background: linear-gradient(to bottom, #fdf3e3, white) top / 100% 150px no-repeat, white;
+}
+
+/* ===== Swiper 輪播分頁指示器（原 Carousel.svelte :global 樣式） ===== */
+.swiper-pagination {
+	bottom: 30px !important;
+}
+.swiper-pagination-bullet {
+	width: 20px;
+	height: 4px;
+	border-radius: 2px;
+	background-color: #ffffff;
+	opacity: 1;
+	transition: width 0.3s, background-color 0.3s;
+}
+.swiper-pagination-bullet-active {
+	width: 40px;
+	background-color: #e60000;
+}
+
+/* ===== 章節正文段落（{@html} 注入，無法以 scoped/Tailwind 樣式化，保留全域規則） ===== */
+.chapter-content > p {
+	text-indent: 2em;
+	margin: 0;
+	line-height: 2.2;
+	text-align: justify;
+}
+.chapter-content .first-letter {
+	font-size: 1.4em;
+	font-weight: bold;
+	margin-right: 0.15em;
+	vertical-align: -0.1em;
+}
+
+/* ===== keyframes（保留，不翻譯） ===== */
+@keyframes header_anime_fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes yomp { 0% { transform: translateY(0); } 50% { transform: translateY(-3px); } to { transform: translateY(0); } }
+@keyframes report-spin { to { transform: rotate(360deg); } }

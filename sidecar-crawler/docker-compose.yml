@@ -1,0 +1,47 @@
+# 僅啟動 Sidecar；主站 Rust 服務可沿用既有部署方式，
+# 或將此服務加入主站的 docker-compose 網路。
+#
+# 安全性：主機端只綁定 127.0.0.1，不對外公開。
+# 若主站也在容器內，改用 internal network 並移除 ports，讓主站以
+# http://sidecar:3001 連線。
+
+services:
+  sidecar:
+    build:
+      context: .
+      # 預設使用 Playwright 官方映像；若無法連線 mcr.microsoft.com，
+      # 可用 SIDECAR_DOCKERFILE=Dockerfile.node 改用 Docker Hub Node 版。
+      dockerfile: ${SIDECAR_DOCKERFILE:-Dockerfile}
+    image: novel-sidecar-crawler:latest
+    container_name: novel-sidecar-crawler
+    restart: always
+    ports:
+      - "127.0.0.1:3001:3001"
+    environment:
+      NODE_ENV: production
+      # 容器內需綁 0.0.0.0 才能接受主機 port mapping；對外仍由 127.0.0.1 限制
+      SIDECAR_HOST: 0.0.0.0
+      SIDECAR_PORT: "3001"
+      SIDECAR_MAX_CONCURRENCY: "4"
+      SIDECAR_MAX_QUEUE: "8"
+      SIDECAR_MEMORY_LIMIT_MB: "512"
+    # Headless Chromium 需要較大的 /dev/shm
+    shm_size: "1gb"
+    mem_limit: 768m
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3001/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

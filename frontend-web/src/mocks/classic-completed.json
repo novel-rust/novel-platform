@@ -1,0 +1,71 @@
+{
+  "featuredBook": {
+    "id": "201",
+    "title": "經典完結：亂世佳人",
+    "cover": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=400&h=500&fit=crop",
+    "author": "亂世筆者",
+    "description": "一個跨越時代的愛情故事，在戰火紛飛的年代，兩個人如何守護彼此的誓言。"
+  },
+  "recommendedBooks": [
+    {
+      "id": "202",
+      "title": "歲月如歌",
+      "cover": "https://images.unsplash.com/photo-1494783367193-149034c05e8f?w=200&h=280&fit=crop",
+      "author": "歲月",
+      "description": "回憶往事，那些青蔥歲月裡的點點滴滴。",
+      "category": "經典文學"
+    },
+    {
+      "id": "203",
+      "title": "似水流年",
+      "cover": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=200&h=280&fit=crop",
+      "author": "流年",
+      "description": "時間如水，沖淡了記憶，卻沖不走那份情感。",
+      "category": "現代文學"
+    },
+    {
+      "id": "204",
+      "title": "春華秋實",
+      "cover": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=280&fit=crop",
+      "author": "春秋",
+      "description": "四季更迭，記錄了一段刻骨銘心的感情。",
+      "category": "都市愛戀"
+    },
+    {
+      "id": "205",
+      "title": "浮生若夢",
+      "cover": "https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?w=200&h=280&fit=crop",
+      "author": "浮生",
+      "description": "人生如夢，一場繁華一場空。",
+      "category": "古典文學"
+    },
+    {
+      "id": "206",
+      "title": "往事如煙",
+      "cover": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=200&h=280&fit=crop",
+      "author": "往事",
+      "description": "回憶往事，那些人，那些事。",
+      "category": "回憶錄"
+    },
+    {
+      "id": "207",
+      "title": "錦瑟華年",
+      "cover": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=200&h=280&fit=crop",
+      "author": "錦瑟",
+      "description": "最美的年華，遇見最美的你。",
+      "category": "浪漫愛情"
+    }
+  ],
+  "rankedBooks": [
+    { "id": "208", "title": "紅樓夢", "author": "曹雪芹", "metric": "5,234,567", "cover": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=100&h=140&fit=crop" },
+    { "id": "209", "title:": "三國演義", "author": "羅貫中", "metric": "4,876,543", "cover": "https://images.unsplash.com/photo-1535905557558-afc4877a26fc?w=100&h=140&fit=crop" },
+    { "id": "210", "title": "水滸傳", "author": "施耐庵", "metric": "3,765,432", "cover": "https://images.unsplash.com/photo-1519074069444-1ba4fff66d16?w=100&h=140&fit=crop" },
+    { "id": "211", "title": "西遊記", "author": "吳承恩", "metric": "3,456,789", "cover": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=100&h=140&fit=crop" },
+    { "id": "212", "title": "封神演義", "author": "許仲琳", "metric": "2,345,678", "cover": "https://images.unsplash.com/photo-1531816458010-fb7685eecbcb?w=100&h=140&fit=crop" },
+    { "id": "213", "title": "聊齋志異", "author": "蒲松齡", "metric": "1,987,654", "cover": "https://images.unsplash.com/photo-1474932430478-367dbb6832c1?w=100&h=140&fit=crop" },
+    { "id": "214", "title": "金瓶梅", "author": "蘭陵笑笑生", "metric": "1,876,543", "cover": "https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=100&h=140&fit=crop" },
+    { "id": "215", "title": "醒世恆言", "author": "馮夢龍", "metric": "1,234,567", "cover": "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=100&h=140&fit=crop" },
+    { "id": "216", "title": "警世通言", "author": "馮夢龍", "metric": "987,654", "cover": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=100&h=140&fit=crop" },
+    { "id": "217", "title": "喻世明言", "author": "馮夢龍", "metric": "876,543", "cover": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=100&h=140&fit=crop" }
+  ]
+}
